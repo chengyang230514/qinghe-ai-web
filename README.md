@@ -2,6 +2,12 @@
 
 这是一个面向“传智杯 AI Web 网页开发挑战赛”的前端演示项目，围绕 **学习规划、知识库问答、情绪支持** 三个真实校园场景，构建 AI Native Web 应用。
 
+## 在线演示
+
+- 在线演示：https://chengyang230514.github.io/qinghe-ai-web/
+- 代码仓库（GitHub）：https://github.com/chengyang230514/qinghe-ai-web
+- 代码仓库（Gitee）：https://gitee.com/chengyang230514/qinghe-ai-web
+
 ## 功能亮点
 
 - 学习规划 Agent：目标拆解 → 阶段匹配 → 周计划生成 → 检查点输出
